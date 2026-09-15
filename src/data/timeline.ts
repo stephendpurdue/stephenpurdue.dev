@@ -22,7 +22,7 @@ const entries: Omit<TimelineEntry, "marker">[] = [
     title: "Cursor x AdTech Hackathon",
     role: "Hackathon",
     description: "Built Whitespace. Gather brand knowledge, generate ad copy.",
-    dateRange: "May 2026",
+    dateRange: "2026",
     links: [{ kind: "github", href: "https://github.com/stephendpurdue/Whitespace" }],
   },
   {
@@ -30,11 +30,26 @@ const entries: Omit<TimelineEntry, "marker">[] = [
     role: "Capstone Project",
     description:
       "Completed a procedurally generated dungeon crawler in Unity. Submitted as my Capstone Project for my final year of University, and released on Itch.io.",
-    dateRange: "Feb - May 2026",
+    dateRange: "2026",
     links: [
       { kind: "web", href: "https://stephendpurdue.itch.io/exodus" },
       { kind: "github", href: "https://github.com/stephendpurdue/Exodus" },
     ],
+  },
+  {
+    title: "Shelly",
+    role: "Personal Project",
+    description: "Built an interactive shell in Python with a custom command-driven interface.",
+    dateRange: "2026",
+    links: [{ kind: "github", href: "https://github.com/stephendpurdue/shelly" }],
+  },
+  {
+    title: "Synapse",
+    role: "AI / Game Project",
+    description:
+      "Created a PPO reinforcement learning combat trainer in Unity to teach agents to improve through iterative fight scenarios.",
+    dateRange: "2026",
+    links: [{ kind: "github", href: "https://github.com/stephendpurdue/Synapse" }],
   },
 ];
 
